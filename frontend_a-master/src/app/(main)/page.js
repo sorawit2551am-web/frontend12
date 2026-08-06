@@ -6,8 +6,9 @@ import Footersection from '@/components/Footersection'
 export default function Home() {
   return (
     <div>
-    <Herosection />
-    <Cardsection />
+      <Herosection />
+      <Cardsection />
+      <Footersection />
     </div>
   );
 }
