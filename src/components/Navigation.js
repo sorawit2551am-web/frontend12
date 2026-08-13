@@ -40,7 +40,7 @@ export default function Navigation() {
             ? 'bg-white/80 backdrop-blur-lg border-gray-100 shadow-md py-0' 
             : 'bg-transparent py-2' 
         }`}
-      >
+      > 
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex h-20 items-center justify-between">
             
@@ -50,16 +50,16 @@ export default function Navigation() {
               className="flex items-center gap-3 group"
             >
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-500 text-white font-bold text-lg shadow-lg shadow-indigo-500/30 transition-transform group-hover:scale-105">
-                M
+                S
               </div>
 
               <div className="flex flex-col">
                 {/* 🛠️ เปลี่ยนสีข้อความโลโก้ตาม isScrolled */}
                 <h1 className={`text-xl font-extrabold tracking-tight transition-colors duration-300 ${textColor}`}>
-                  NextShop
+                  Power core  Pc
                 </h1>
                 <p className={`text-[11px] font-medium uppercase tracking-wider transition-colors duration-300 ${isScrolled ? 'text-gray-500' : 'text-gray-300'}`}>
-                  E-Commerce
+                  Shop
                 </p>
               </div>
             </Link>

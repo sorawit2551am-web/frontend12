@@ -11,7 +11,7 @@ export default function Footersection() {
           
           {/* ==================== ส่วนที่ 1: ข้อมูลร้านค้า ==================== */}
           <div>
-            <h2 className="text-white text-xl font-bold mb-4">NextShop</h2>
+            <h2 className="text-white text-xl font-bold mb-4">POWER CORE PC</h2>
             <p className="text-sm leading-relaxed mb-4">
               แหล่งรวมสินค้าไอทีและแก็ดเจ็ตที่ทันสมัยที่สุด 
               คัดสรรสินค้าคุณภาพเพื่อตอบโจทย์ทุกไลฟ์สไตล์ของคุณ 
@@ -76,7 +76,7 @@ export default function Footersection() {
 
         {/* ==================== ส่วนล่างสุด: Copyright ==================== */}
         <div className="border-t border-gray-800 mt-12 pt-8 text-center text-sm text-gray-500">
-          <p>© {new Date().getFullYear()} NextShop. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} NextSh. All rights reserved.</p>
         </div>
 
       </div>

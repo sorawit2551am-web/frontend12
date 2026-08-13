@@ -3,7 +3,7 @@ import Image from 'next/image';
 
 export default function About() {
   return (
-<section className="py-12 bg-gray-900">
+<section className="bg-sky-100">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* หัวข้อ Section */}
@@ -19,21 +19,21 @@ export default function About() {
           <div className="border rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300 bg-white">
             <div className="relative w-full h-48 bg-gray-100">
               <Image
-                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80"
-                alt="หูฟังไร้สาย Noise Cancelling"
+                src="/speed1.jpg"
+                alt="เคส CORSAIR FRAME 4500X RS-R ARGB Panoramic Glass Mid-Tower"
                 fill
                 className="object-cover"
               />
             </div>
             <div className="p-4">
               <h3 className="text-lg font-semibold text-gray-800 line-clamp-1">
-                หูฟังไร้สาย Noise Cancelling
+                เคส CORSAIR FRAME 4500X RS-R ARGB Panoramic Glass Mid-Towerg
               </h3>
               <p className="text-sm text-gray-500 mt-1 line-clamp-2">
-                ตัดเสียงรบกวนได้ดีเยี่ยม แบตเตอรี่ใช้งานได้ยาวนาน 30 ชั่วโมง
+                สไตค์ขาวเนียน สว่างตา สำหรับสายคลีน
               </p>
               <div className="mt-4 flex items-center justify-between">
-                <span className="text-xl font-bold text-blue-600">฿4,990</span>
+                <span className="text-xl font-bold text-blue-600">฿4,680.00</span>
                 <button className="px-4 py-2 bg-black text-white text-sm font-medium rounded-md hover:bg-gray-800 transition-colors">
                   เพิ่มลงตะกร้า
                 </button>
@@ -45,21 +45,21 @@ export default function About() {
           <div className="border rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300 bg-white">
             <div className="relative w-full h-48 bg-gray-100">
               <Image
-                src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500&q=80"
-                alt="กล้อง Mirrorless 4K"
+                src="/speed2.jpg"
+                alt="เมาส์ Logitech G102"
                 fill
                 className="object-cover"
               />
             </div>
             <div className="p-4">
               <h3 className="text-lg font-semibold text-gray-800 line-clamp-1">
-                กล้อง Mirrorless 4K
+                เมาส์ Logitech G102
               </h3>
               <p className="text-sm text-gray-500 mt-1 line-clamp-2">
-                กล้องดิจิตอลความละเอียดสูง พร้อมเลนส์คิท 15-45mm
+                ใช้เวลาในเกมให้คุ้มค่าที่สุดด้วยเมาส์เกมมิ่ง G102 ที่มีเทคโนโลยี LIGHTSYNC เซ็นเซอร์เกรดเกมมิ่งและดีไซน์คลาสสิก 6 ปุ่ม เติมไฟให้กับเกมแล้วต้อสู่ด้วย G102
               </p>
               <div className="mt-4 flex items-center justify-between">
-                <span className="text-xl font-bold text-blue-600">฿25,900</span>
+                <span className="text-xl font-bold text-blue-600">฿560.00</span>
                 <button className="px-4 py-2 bg-black text-white text-sm font-medium rounded-md hover:bg-gray-800 transition-colors">
                   เพิ่มลงตะกร้า
                 </button>
@@ -71,25 +71,25 @@ export default function About() {
           <div className="border rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300 bg-white">
             <div className="relative w-full h-48 bg-gray-100">
               <Image
-                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80"
-                alt="นาฬิกาสมาร์ทวอทช์"
+                src="/speed3.jpg"
+                alt="การ์ดจอ MSI GeForce RTX 5070 12G SHADOW 2X OC 12GB GDDR7"
                 fill
                 className="object-cover"
               />
             </div>
             <div className="p-4">
               <h3 className="text-lg font-semibold text-gray-800 line-clamp-1">
-                นาฬิกาสมาร์ทวอทช์
+                การ์ดจอ MSI GeForce RTX 5070 12G SHADOW 2X OC 12GB GDDR7
               </h3>
               <p className="text-sm text-gray-500 mt-1 line-clamp-2">
-                ติดตามการออกกำลังกาย วัดอัตราการเต้นของหัวใจ กันน้ำได้
+                ตณสามารถบรรจุประสิทธิภาพสูงไว้ในขนาดที่เล็กกว่าด้วยการ์ด GeForce Enthusiast SFF-Ready มองหาเคสที่เข้ากันได้กับการ์ด GeForce Enthusiast SFF-Ready เพื่อให้พอดีและปรับแต่งพีซีของคุณให้มีประสิทธิภาพยิ่งขึ้น
               </p>
               <div className="mt-4 flex items-center justify-between">
-                <span className="text-xl font-bold text-blue-600">฿3,200</span>
+                <span className="text-xl font-bold text-blue-600">฿31,500.00</span>
                 <button className="px-4 py-2 bg-black text-white text-sm font-medium rounded-md hover:bg-gray-800 transition-colors">
                   เพิ่มลงตะกร้า
                 </button>
-              </div>
+              </div>  
             </div>
           </div>
 
